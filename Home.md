@@ -3,7 +3,8 @@ Welcome to the scala-learning wiki!
 * Difference between List and Sequence in Scala.
 * What are Class, Case-class, and Trait in Scala?
 * What is Auxiliary constructor in Scala?
+* What is Primary constructor in Scala?
 * What is an implicit in Scala?
 * apply Vs upapply methods in Scala.
-* Difference between Methods and Functions.    
+* Difference between Methods and Functions.
   
