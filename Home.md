@@ -8,6 +8,7 @@ Welcome to the scala-learning wiki!
   * **Ans:** 
     1. https://stackoverflow.com/questions/10866639/difference-between-a-seq-and-a-list-in-scala
     1. https://stackoverflow.com/questions/28092265/how-does-usage-of-seq-compare-to-that-of-list-array-and-vector
+    1. https://docs.scala-lang.org/overviews/collections/performance-characteristics.html
 * What are Class, Case-class, and Trait in Scala?
 * What is Auxiliary constructor in Scala?
 * What is Primary constructor in Scala?
