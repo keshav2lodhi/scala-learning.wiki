@@ -11,7 +11,13 @@ Welcome to the scala-learning wiki!
     1. https://docs.scala-lang.org/overviews/collections/performance-characteristics.html
 * What are Class, Case-class, and Trait in Scala?
 * What is Auxiliary constructor in Scala?
+  * **Ans:** 
+    1. https://www.geeksforgeeks.org/scala-auxiliary-constructor/
+    1. https://www.journaldev.com/9821/scala-auxiliary-constructors-in-depth
 * What is Primary constructor in Scala?
+  * **Ans:**
+    1. https://www.geeksforgeeks.org/scala-primary-constructor/
+    1. https://www.journaldev.com/9810/scala-primary-constructor-indepth
 * What is an implicit in Scala?
 * apply Vs upapply methods in Scala.
 * Difference between Methods and Functions.
