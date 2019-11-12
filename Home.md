@@ -3,6 +3,14 @@ Welcome to the scala-learning wiki!
 ## Questions on Apache Kafka
 * Kafka consumer balancing 
   * **Ans:** https://stackoverflow.com/questions/40326600/balancing-kafka-consumers
+
+## Questions on Apache Cassandra and MongoDB
+* Cassandra Vs MongoDB
+  * **Ans:** 
+    1. https://blog.panoply.io/cassandra-vs-mongodb
+    1. https://scalegrid.io/blog/cassandra-vs-mongodb/
+    1. https://data-flair.training/blogs/cassandra-vs-mongodb/
+
 ## Questions in Scala 
 * Difference between List and Sequence in Scala.
   * **Ans:** 
