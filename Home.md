@@ -3,6 +3,10 @@ Welcome to the scala-learning wiki!
 ## Questions on Apache Kafka
 * Kafka consumer balancing 
   * **Ans:** https://stackoverflow.com/questions/40326600/balancing-kafka-consumers
+* Kafka Consumers: Reading Data from Kafka
+  * **Ans:** 
+    1. https://www.oreilly.com/library/view/kafka-the-definitive/9781491936153/ch04.html
+    1. https://stackoverflow.com/questions/35561110/can-multiple-kafka-consumers-read-same-message-from-the-partition 
 
 ## Questions on Apache Cassandra and MongoDB
 * Cassandra Vs MongoDB
