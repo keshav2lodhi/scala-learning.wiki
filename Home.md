@@ -34,4 +34,6 @@ Welcome to the scala-learning wiki!
 * apply Vs upapply methods in Scala.
 * Difference between Methods and Functions.
   * **Ans:** https://dzone.com/articles/revealing-scala-magician’s
+* Scala Type Bounds: Upper Bounds, Lower Bounds and View Bounds
+  * **Ans:** https://www.journaldev.com/9609/scala-typebounds-upper-lower-and-view-bounds
   
